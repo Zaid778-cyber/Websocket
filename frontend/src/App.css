@@ -1,0 +1,108 @@
+/* Base Theme */
+body {
+  background: #1e1e1e;
+  color: #ff4d4d;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wrapper */
+.box {
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Inputs */
+input {
+  height: 45px;
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background: #2c2c2c;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+input:focus {
+  background: #333;
+  box-shadow: 0 0 8px #ff4d4d;
+}
+
+/* Buttons */
+button {
+  height: 48px;
+  width: 100%;
+  max-width: 180px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d4d;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #ff2b2b;
+  box-shadow: 0 0 12px #ff4d4d;
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.97);
+}
+
+/* Media Queries for smoother responsiveness */
+@media (max-width: 480px) {
+  .box {
+    padding: 15px;
+  }
+
+  input {
+    height: 42px;
+    font-size: 15px;
+  }
+
+  button {
+    height: 45px;
+    font-size: 16px;
+    max-width: 160px;
+  }
+}
+
+@media (min-width: 768px) {
+  .box {
+    max-width: 500px;
+  }
+
+  input {
+    font-size: 17px;
+  }
+
+  button {
+    font-size: 19px;
+  }
+}
+/* Nano ID Styling */
+.nano {
+  color: #e3ff80;
+  font-weight: 1200px;
+  background: #525252;
+  padding: 3px 6px;
+  border-radius: 6px;
+  margin-right: 4px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  display: inline-block;
+}
